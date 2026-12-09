@@ -23,7 +23,7 @@
   "devDependencies": {
     "@zlliang/toolkit": "workspace:*",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.3",
     "typescript": "^6.0.3"
   },
   "packageManager": "pnpm@12.23.0"
