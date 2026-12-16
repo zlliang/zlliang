@@ -12,8 +12,8 @@
     "@zlliang/theme": "workspace:*"
   },
   "devDependencies": {
-    "@astrojs/vercel": "11.0.22",
-    "astro": "7.4.13",
+    "@astrojs/vercel": "12.0.1",
+    "astro": "7.5.1",
     "typescript": "^6.0.3"
   }
 }
